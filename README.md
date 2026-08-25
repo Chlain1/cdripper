@@ -6,8 +6,13 @@ For the script to work, we need this dotnet tool, that calculates the hash of th
 ```bash
 dotnet tool install -g MetaBrainz.MusicBrainz.dotnet-mbdiscid
 ```
+Following Packages need to be installed for the script to work too
+```
+cdparanoia
+ffmpeg
+```
 
-You also need `ffmpeg` installed for MP3 encoding and writing metadata tags.
+- cdparanoia is the tool that extracts the files from the CD and ffmpeg converts the files to mp3
 
 ## Running the Script
 ```bash
