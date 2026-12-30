@@ -6,7 +6,13 @@ For the script to work, we need this dotnet tool, that calculates the hash of th
 ```bash
 dotnet tool install -g MetaBrainz.MusicBrainz.dotnet-mbdiscid
 ```
+Following Packages need to be installed for the script to work too
+```
+cdparanoia
+ffmpeg
+```
 
+<<<<<<< HEAD
 You also need `cdparanoia`, `ffmpeg`, `curl`, `jq`, `eject` and `udevadm` (part of systemd). `cd-info` is optional.
 
 ## Running the Script
@@ -25,3 +31,4 @@ Quit with `q` + Enter while it is waiting, or with Ctrl+C at any time.
 Albums are saved in their own folder in `output-dir` (default: current directory). Existing folders are never overwritten, a second one gets the suffix ` (2)`.
 
 To use another drive: `CDROM_DEVICE=/dev/sr1 bash cdripper.sh`
+
